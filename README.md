@@ -1,19 +1,22 @@
 Hi there 👋, I'm Bipin Kumar
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=B.Tech+IT+Student;Aspiring+Software+Developer;Learning+C%2C+C%2B%2B%2C+Python;Open+to+Internships!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Hi+I'm+Bipin+Kumar;B.Tech+IT+Student;Aspiring+Software+Developer;Open+to+Internships!" alt="Typing SVG" />
+</p><p align="center">
+  <img src="https://komarev.com/ghpvc/?username=BipinSinghDev&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>---
 
 👨‍💻 About Me
 
-🎓 B.Tech (Information Technology) - 2nd Year
-🏛️ Guru Ghasidas Vishwavidyalaya (GGV), Central University of Chhattisgarh
+🎓 B.Tech (Information Technology) | 2nd Year
+🏛️ Guru Ghasidas Vishwavidyalaya (GGV)
+Central University of Chhattisgarh
 
 📍 Location: Parsa, Saran, Bihar, India 🇮🇳
 
-💡 I am passionate about programming and continuously learning new technologies.
+💻 Passionate about programming and always eager to learn new technologies.
 
-🌱 Currently improving my knowledge of:
+🌱 Currently improving my skills in:
 
 - C Programming
 - C++
@@ -25,71 +28,81 @@ Hi there 👋, I'm Bipin Kumar
 
 🎨 Hobby: Painting
 
-💼 Currently Open for Internship Opportunities
+💼 Open to Internship Opportunities
 
 ---
 
 🚀 Tech Stack
 
-Languages
+Languages & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,html" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,html,git,github,vscode" />
 </p>Computer Science
 
 - 📚 Data Structures & Algorithms
-- 🧩 Object-Oriented Programming
+- 🧠 Object-Oriented Programming (OOP)
 - 💻 Problem Solving
-- 🖥️ Computer Fundamentals
+- ⚙️ Computer Science Fundamentals
 
 ---
 
-📖 Currently Learning
+🌱 Currently Learning
 
 - Advanced C++
-- Data Structures & Algorithms
-- Python Programming
-- Web Development
+- DSA
+- Python
 - Git & GitHub
+- Web Development
 
 ---
 
-🎯 Career Goal
+📊 GitHub Statistics
 
-I aim to become a skilled Software Engineer by continuously learning new technologies, solving programming problems, and building impactful software.
-
----
-
-🌟 GitHub Stats
-
-<p align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/><img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/></p><p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/></p>---
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=BipinSinghDev&show_icons=true&theme=tokyonight&hide_border=true"/><img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=BipinSinghDev&theme=tokyonight&hide_border=true"/>
+</p><p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BipinSinghDev&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>---
 
 🏆 GitHub Trophies
 
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=algolia&margin-w=10"/></p>---
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=BipinSinghDev&theme=algolia&margin-w=10&margin-h=10"/>
+</p>---
 
 📈 Contribution Graph
 
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/></p>---
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=BipinSinghDev&theme=tokyo-night"/>
+</p>---
 
-📫 Connect with Me
+📫 Connect With Me
 
-📧 Email: bipinsingh20062@gmail.com
+<p align="left">📧 Email: bipinsingh20062@gmail.com
 
 📱 Phone: +91 7461912599
 
-📍 Address: Parsa, Saran, Bihar, India
+📍 Location: Parsa, Saran, Bihar, India
+
+</p>---
+
+🎯 Career Objective
+
+I am a passionate Information Technology student who enjoys learning programming, solving problems, and exploring new technologies. I am looking for internship opportunities where I can improve my skills, contribute to real-world projects, and grow as a software developer.
 
 ---
 
-💬 Quote
+💡 Fun Fact
 
-«"Learning never stops. Every line of code makes me a better developer."»
+🎨 I love painting when I'm away from coding.
+
+☕ I believe every bug teaches something new.
 
 ---
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p><p align="center">
-⭐ Thanks for visiting my profile! ⭐
+<p align="center">⭐ Thanks for visiting my profile!
+
+"Code • Learn • Build • Repeat" 🚀
+
 </p>
